@@ -1,0 +1,251 @@
+﻿Transaction_ID,Date,Customer_ID,Customer_Name,Product_ID,Product_Name,Category,Quantity,Unit_Price,Payment_Method,Region,Customer_Segment,Customer_Since,Total_Amount
+TRX0001,2024-04-24,CUST043,Michael Brown,P004,Coffee Maker,Appliances,3,75.99,Credit Card,North,Standard,2023-01-06,227.97
+TRX0002,2024-08-21,CUST030,Linda Martin,P006,Office Chair,Furniture,2,199.99,Debit Card,South,Premium,2022-07-24,399.98
+TRX0003,2024-08-15,CUST045,James Johnson,P002,Smartphone,Electronics,5,699.99,Credit Card,South,Standard,2024-05-21,3499.95
+TRX0004,2024-10-12,CUST018,Harper Clark,P009,Monitor,Electronics,2,249.99,Cash,South,Basic,2022-04-22,499.98
+TRX0005,2024-09-09,CUST026,Nancy Collins,P005,Blender,Appliances,1,59.99,Debit Card,South,Premium,2023-05-10,59.99
+TRX0006,2024-12-12,CUST026,Nancy Collins,P008,Bookshelf,Furniture,2,149.99,Credit Card,South,Premium,2023-05-10,299.98
+TRX0007,2025-01-13,CUST035,Henry Roberts,P005,Blender,Appliances,5,59.99,PayPal,East,Basic,2022-07-24,299.95
+TRX0008,2024-06-10,CUST033,Ryan Mitchell,P008,Bookshelf,Furniture,1,142.49,Cash,South,Premium,2023-05-16,142.49
+TRX0009,2024-06-21,CUST051,Daniel Garcia,P007,Desk,Furniture,5,284.99,PayPal,West,Premium,2023-02-15,1424.95
+TRX0010,2024-11-26,CUST034,Grace Perez,P005,Blender,Appliances,5,56.99,Cash,Central,Standard,2022-11-28,284.95
+TRX0011,2025-02-23,CUST022,Patricia Moore,P002,Smartphone,Electronics,3,699.99,Credit Card,West,Basic,2024-02-24,2099.97
+TRX0012,2024-08-13,CUST033,Ryan Mitchell,P003,Headphones,Electronics,5,142.49,Debit Card,Central,Premium,2023-05-16,712.45
+TRX0013,2024-07-11,CUST010,Isabella Thomas,P006,Office Chair,Furniture,2,209.99,Cash,Central,Standard,2024-01-22,419.98
+TRX0014,2024-12-07,CUST002,Emma Wilson,P002,Smartphone,Electronics,3,699.99,Credit Card,North,Basic,2021-08-17,2099.97
+TRX0015,2025-01-16,CUST006,Sophia Taylor,P002,Smartphone,Electronics,4,664.99,Credit Card,South,Premium,2022-04-03,2659.96
+TRX0016,2024-11-30,CUST036,Chloe Young,P003,Headphones,Electronics,3,157.49,PayPal,South,Premium,2021-11-15,472.47
+TRX0017,2025-03-20,CUST013,Joseph Jackson,P005,Blender,Appliances,4,59.99,PayPal,Central,Standard,2023-05-15,239.96
+TRX0018,2024-06-01,CUST016,Amelia Martin,P004,Coffee Maker,Appliances,1,79.99,Cash,Central,Premium,2021-07-11,79.99
+TRX0019,2024-07-27,CUST038,Lily King,P004,Coffee Maker,Appliances,1,75.99,Cash,South,Basic,2022-11-21,75.99
+TRX0020,2024-04-17,CUST056,Amelia Martin,P006,Office Chair,Furniture,1,209.99,Credit Card,East,Premium,2024-06-20,209.99
+TRX0021,2024-12-05,CUST014,Charlotte White,P009,Monitor,Electronics,2,262.49,PayPal,South,Standard,2021-03-07,524.98
+TRX0022,2024-10-26,CUST013,Joseph Jackson,P002,Smartphone,Electronics,1,699.99,Debit Card,West,Standard,2023-05-15,699.99
+TRX0023,2024-11-26,CUST056,Amelia Martin,P001,Laptop,Electronics,1,854.99,PayPal,East,Basic,2024-06-20,854.99
+TRX0024,2024-08-06,CUST013,Joseph Jackson,P004,Coffee Maker,Appliances,5,79.99,Credit Card,West,Basic,2023-05-15,399.95
+TRX0025,2024-08-21,CUST030,Linda Martin,P004,Coffee Maker,Appliances,1,79.99,Cash,North,Premium,2022-07-24,79.99
+TRX0026,2025-01-02,CUST054,Charlotte White,P001,Laptop,Electronics,1,899.99,Credit Card,West,Standard,2022-08-24,899.99
+TRX0027,2024-12-03,CUST014,Charlotte White,P007,Desk,Furniture,1,299.99,PayPal,North,Standard,2021-03-07,299.99
+TRX0028,2024-08-14,CUST060,Evelyn Walker,P008,Bookshelf,Furniture,3,149.99,PayPal,South,Basic,2021-05-23,449.97
+TRX0029,2024-08-30,CUST014,Charlotte White,P001,Laptop,Electronics,5,944.99,Cash,East,Basic,2021-03-07,4724.95
+TRX0030,2024-04-26,CUST038,Lily King,P008,Bookshelf,Furniture,5,157.49,Credit Card,North,Premium,2022-11-21,787.45
+TRX0031,2024-05-12,CUST055,William Harris,P003,Headphones,Electronics,1,157.49,Cash,South,Standard,2024-07-11,157.49
+TRX0032,2024-06-01,CUST057,Richard Lee,P010,Keyboard,Electronics,2,94.49,Cash,Central,Basic,2023-01-11,188.98
+TRX0033,2024-11-01,CUST043,Michael Brown,P010,Keyboard,Electronics,5,94.49,Debit Card,East,Basic,2023-01-06,472.45
+TRX0034,2025-03-09,CUST046,Sophia Taylor,P006,Office Chair,Furniture,2,199.99,PayPal,South,Premium,2022-06-26,399.98
+TRX0035,2025-02-25,CUST020,Evelyn Walker,P008,Bookshelf,Furniture,3,142.49,Cash,West,Premium,2024-05-17,427.47
+TRX0036,2025-01-14,CUST007,Robert Miller,P002,Smartphone,Electronics,5,699.99,Debit Card,South,Standard,2021-10-13,3499.95
+TRX0037,2024-05-06,CUST057,Richard Lee,P004,Coffee Maker,Appliances,3,79.99,Credit Card,West,Premium,2023-01-11,239.97
+TRX0038,2025-03-27,CUST020,Evelyn Walker,P010,Keyboard,Electronics,5,85.49,Debit Card,North,Basic,2024-05-17,427.45
+TRX0039,2024-08-14,CUST008,Ava Anderson,P002,Smartphone,Electronics,5,699.99,Debit Card,East,Premium,2021-07-29,3499.95
+TRX0040,2024-07-17,CUST046,Sophia Taylor,P006,Office Chair,Furniture,2,199.99,PayPal,East,Basic,2022-06-26,399.98
+TRX0041,2024-05-18,CUST041,John Smith,P007,Desk,Furniture,3,284.99,Cash,East,Basic,2023-02-18,854.97
+TRX0042,2025-02-21,CUST017,Richard Lee,P003,Headphones,Electronics,4,157.49,PayPal,Central,Basic,2022-03-24,629.96
+TRX0043,2024-05-28,CUST005,James Johnson,P003,Headphones,Electronics,5,142.49,Debit Card,Central,Premium,2022-05-17,712.45
+TRX0044,2024-06-15,CUST028,Betty Campbell,P003,Headphones,Electronics,1,149.99,Debit Card,North,Standard,2023-07-09,149.99
+TRX0045,2024-07-17,CUST044,Olivia Davis,P004,Coffee Maker,Appliances,1,79.99,PayPal,Central,Premium,2022-12-06,79.99
+TRX0046,2024-06-19,CUST060,Evelyn Walker,P004,Coffee Maker,Appliances,2,79.99,PayPal,North,Basic,2021-05-23,159.98
+TRX0047,2024-09-18,CUST051,Daniel Garcia,P007,Desk,Furniture,2,299.99,Credit Card,North,Standard,2023-02-15,599.98
+TRX0048,2024-04-20,CUST055,William Harris,P008,Bookshelf,Furniture,2,149.99,PayPal,East,Standard,2024-07-11,299.98
+TRX0049,2024-07-26,CUST015,William Harris,P001,Laptop,Electronics,2,899.99,Debit Card,East,Basic,2021-03-03,1799.98
+TRX0050,2024-08-21,CUST023,Mark Carter,P009,Monitor,Electronics,4,262.49,Debit Card,North,Basic,2022-02-12,1049.96
+TRX0051,2024-08-12,CUST012,Mia Robinson,P010,Keyboard,Electronics,3,85.49,Cash,Central,Standard,2024-04-24,256.47
+TRX0052,2024-09-24,CUST047,Robert Miller,P006,Office Chair,Furniture,4,209.99,Cash,West,Premium,2021-03-30,839.96
+TRX0053,2024-07-07,CUST017,Richard Lee,P001,Laptop,Electronics,4,854.99,Credit Card,East,Standard,2022-03-24,3419.96
+TRX0054,2024-05-06,CUST043,Michael Brown,P006,Office Chair,Furniture,5,199.99,Cash,East,Premium,2023-01-06,999.95
+TRX0055,2024-09-06,CUST043,Michael Brown,P007,Desk,Furniture,3,299.99,Debit Card,Central,Basic,2023-01-06,899.97
+TRX0056,2024-07-08,CUST027,George Adams,P007,Desk,Furniture,2,314.99,Debit Card,West,Premium,2022-03-28,629.98
+TRX0057,2024-04-01,CUST020,Evelyn Walker,P005,Blender,Appliances,2,59.99,Debit Card,West,Standard,2024-05-17,119.98
+TRX0058,2024-11-13,CUST044,Olivia Davis,P004,Coffee Maker,Appliances,5,79.99,Credit Card,North,Standard,2022-12-06,399.95
+TRX0059,2024-12-20,CUST043,Michael Brown,P010,Keyboard,Electronics,3,85.49,Credit Card,East,Basic,2023-01-06,256.47
+TRX0060,2024-07-11,CUST010,Isabella Thomas,P001,Laptop,Electronics,1,899.99,PayPal,Central,Basic,2024-01-22,899.99
+TRX0061,2024-11-20,CUST027,George Adams,P010,Keyboard,Electronics,2,89.99,PayPal,West,Basic,2022-03-28,179.98
+TRX0062,2024-06-15,CUST042,Emma Wilson,P001,Laptop,Electronics,1,899.99,Credit Card,South,Premium,2021-07-18,899.99
+TRX0063,2024-12-22,CUST030,Linda Martin,P001,Laptop,Electronics,5,899.99,Cash,West,Basic,2022-07-24,4499.95
+TRX0064,2024-11-24,CUST043,Michael Brown,P009,Monitor,Electronics,5,262.49,Debit Card,West,Premium,2023-01-06,1312.45
+TRX0065,2024-12-15,CUST028,Betty Campbell,P009,Monitor,Electronics,4,249.99,PayPal,West,Standard,2023-07-09,999.96
+TRX0066,2024-08-05,CUST054,Charlotte White,P005,Blender,Appliances,5,59.99,Credit Card,East,Standard,2022-08-24,299.95
+TRX0067,2024-05-10,CUST046,Sophia Taylor,P005,Blender,Appliances,2,59.99,Debit Card,East,Premium,2022-06-26,119.98
+TRX0068,2024-05-12,CUST009,David Martinez,P003,Headphones,Electronics,2,149.99,Credit Card,South,Basic,2024-10-17,299.98
+TRX0069,2024-10-30,CUST027,George Adams,P006,Office Chair,Furniture,5,199.99,PayPal,North,Basic,2022-03-28,999.95
+TRX0070,2024-11-02,CUST025,Brian Hall,P010,Keyboard,Electronics,1,94.49,PayPal,West,Basic,2024-01-22,94.49
+TRX0071,2024-09-28,CUST020,Evelyn Walker,P007,Desk,Furniture,4,314.99,Credit Card,West,Basic,2024-05-17,1259.96
+TRX0072,2024-08-18,CUST028,Betty Campbell,P008,Bookshelf,Furniture,1,149.99,Debit Card,West,Premium,2023-07-09,149.99
+TRX0073,2024-06-24,CUST054,Charlotte White,P008,Bookshelf,Furniture,2,157.49,Cash,West,Premium,2022-08-24,314.98
+TRX0074,2025-01-14,CUST043,Michael Brown,P001,Laptop,Electronics,1,899.99,Credit Card,West,Basic,2023-01-06,899.99
+TRX0075,2024-04-26,CUST017,Richard Lee,P007,Desk,Furniture,3,299.99,PayPal,East,Standard,2022-03-24,899.97
+TRX0076,2024-10-12,CUST018,Harper Clark,P007,Desk,Furniture,3,284.99,PayPal,North,Premium,2022-04-22,854.97
+TRX0077,2025-01-02,CUST004,Olivia Davis,P006,Office Chair,Furniture,2,189.99,Cash,North,Basic,2022-07-18,379.98
+TRX0078,2024-07-12,CUST054,Charlotte White,P001,Laptop,Electronics,5,899.99,Credit Card,South,Standard,2022-08-24,4499.95
+TRX0079,2025-03-09,CUST008,Ava Anderson,P010,Keyboard,Electronics,2,89.99,Debit Card,East,Basic,2021-07-29,179.98
+TRX0080,2025-02-05,CUST039,Samuel Wright,P002,Smartphone,Electronics,2,699.99,Cash,Central,Basic,2021-07-29,1399.98
+TRX0081,2024-09-07,CUST037,Jack Allen,P007,Desk,Furniture,4,299.99,Cash,Central,Premium,2022-03-17,1199.96
+TRX0082,2025-02-16,CUST016,Amelia Martin,P002,Smartphone,Electronics,3,734.99,Cash,Central,Basic,2021-07-11,2204.97
+TRX0083,2024-09-25,CUST035,Henry Roberts,P007,Desk,Furniture,3,284.99,Debit Card,North,Standard,2022-07-24,854.97
+TRX0084,2024-12-07,CUST007,Robert Miller,P007,Desk,Furniture,3,299.99,Credit Card,West,Basic,2021-10-13,899.97
+TRX0085,2024-12-24,CUST042,Emma Wilson,P005,Blender,Appliances,5,62.99,PayPal,West,Standard,2021-07-18,314.95
+TRX0086,2025-01-29,CUST018,Harper Clark,P006,Office Chair,Furniture,2,189.99,Debit Card,West,Basic,2022-04-22,379.98
+TRX0087,2024-11-24,CUST037,Jack Allen,P010,Keyboard,Electronics,4,89.99,Cash,West,Standard,2022-03-17,359.96
+TRX0088,2024-07-03,CUST032,Dorothy Nelson,P004,Coffee Maker,Appliances,3,79.99,Debit Card,East,Premium,2021-11-23,239.97
+TRX0089,2025-03-26,CUST057,Richard Lee,P005,Blender,Appliances,5,56.99,Credit Card,North,Basic,2023-01-11,284.95
+TRX0090,2024-10-26,CUST032,Dorothy Nelson,P009,Monitor,Electronics,2,249.99,PayPal,West,Basic,2021-11-23,499.98
+TRX0091,2024-05-18,CUST019,Thomas Lewis,P004,Coffee Maker,Appliances,4,79.99,Debit Card,Central,Standard,2023-11-01,319.96
+TRX0092,2024-11-29,CUST036,Chloe Young,P009,Monitor,Electronics,3,249.99,Debit Card,East,Premium,2021-11-15,749.97
+TRX0093,2024-11-19,CUST018,Harper Clark,P005,Blender,Appliances,3,59.99,Cash,South,Standard,2022-04-22,179.97
+TRX0094,2024-06-01,CUST048,Ava Anderson,P009,Monitor,Electronics,2,249.99,Credit Card,West,Standard,2023-07-30,499.98
+TRX0095,2025-01-27,CUST049,David Martinez,P009,Monitor,Electronics,5,249.99,Cash,South,Standard,2024-01-04,1249.95
+TRX0096,2024-07-26,CUST024,Sandra Phillips,P003,Headphones,Electronics,3,142.49,Credit Card,East,Basic,2024-08-23,427.47
+TRX0097,2024-04-28,CUST036,Chloe Young,P005,Blender,Appliances,2,59.99,Cash,North,Premium,2021-11-15,119.98
+TRX0098,2024-08-24,CUST031,Paul Baker,P008,Bookshelf,Furniture,4,149.99,Credit Card,North,Standard,2021-01-14,599.96
+TRX0099,2024-12-01,CUST008,Ava Anderson,P002,Smartphone,Electronics,4,699.99,Cash,Central,Premium,2021-07-29,2799.96
+TRX0100,2025-03-18,CUST004,Olivia Davis,P003,Headphones,Electronics,2,157.49,Debit Card,North,Basic,2022-07-18,314.98
+TRX0101,2024-05-31,CUST036,Chloe Young,P007,Desk,Furniture,5,314.99,Credit Card,Central,Standard,2021-11-15,1574.95
+TRX0102,2024-11-17,CUST059,Thomas Lewis,P008,Bookshelf,Furniture,3,157.49,PayPal,East,Premium,2022-01-29,472.47
+TRX0103,2025-02-12,CUST004,Olivia Davis,P010,Keyboard,Electronics,1,89.99,Credit Card,East,Premium,2022-07-18,89.99
+TRX0104,2024-05-12,CUST011,Daniel Garcia,P004,Coffee Maker,Appliances,2,83.99,Cash,South,Basic,2021-06-28,167.98
+TRX0105,2024-10-27,CUST029,Steven Turner,P010,Keyboard,Electronics,4,89.99,Cash,South,Standard,2024-04-21,359.96
+TRX0106,2025-03-28,CUST019,Thomas Lewis,P008,Bookshelf,Furniture,1,149.99,Debit Card,Central,Premium,2023-11-01,149.99
+TRX0107,2024-07-11,CUST028,Betty Campbell,P002,Smartphone,Electronics,5,699.99,Credit Card,East,Basic,2023-07-09,3499.95
+TRX0108,2024-05-07,CUST004,Olivia Davis,P003,Headphones,Electronics,3,157.49,Debit Card,West,Basic,2022-07-18,472.47
+TRX0109,2024-11-26,CUST045,James Johnson,P005,Blender,Appliances,4,59.99,PayPal,West,Basic,2024-05-21,239.96
+TRX0110,2025-02-01,CUST003,Michael Brown,P007,Desk,Furniture,3,314.99,Debit Card,North,Basic,2021-02-21,944.97
+TRX0111,2024-07-27,CUST044,Olivia Davis,P010,Keyboard,Electronics,5,85.49,Debit Card,Central,Basic,2022-12-06,427.45
+TRX0112,2024-06-29,CUST031,Paul Baker,P009,Monitor,Electronics,4,249.99,Credit Card,Central,Standard,2021-01-14,999.96
+TRX0113,2025-02-20,CUST053,Joseph Jackson,P008,Bookshelf,Furniture,1,149.99,Debit Card,West,Standard,2024-02-05,149.99
+TRX0114,2024-09-12,CUST043,Michael Brown,P002,Smartphone,Electronics,2,699.99,PayPal,West,Standard,2023-01-06,1399.98
+TRX0115,2025-03-06,CUST026,Nancy Collins,P009,Monitor,Electronics,1,249.99,Cash,East,Standard,2023-05-10,249.99
+TRX0116,2024-09-13,CUST008,Ava Anderson,P007,Desk,Furniture,5,284.99,PayPal,West,Basic,2021-07-29,1424.95
+TRX0117,2024-07-06,CUST034,Grace Perez,P006,Office Chair,Furniture,5,199.99,PayPal,North,Basic,2022-11-28,999.95
+TRX0118,2024-08-15,CUST036,Chloe Young,P003,Headphones,Electronics,3,149.99,PayPal,North,Basic,2021-11-15,449.97
+TRX0119,2025-02-17,CUST039,Samuel Wright,P004,Coffee Maker,Appliances,2,79.99,Cash,Central,Standard,2021-07-29,159.98
+TRX0120,2024-05-18,CUST015,William Harris,P002,Smartphone,Electronics,4,664.99,Credit Card,West,Premium,2021-03-03,2659.96
+TRX0121,2024-08-28,CUST033,Ryan Mitchell,P005,Blender,Appliances,4,59.99,PayPal,South,Standard,2023-05-16,239.96
+TRX0122,2025-01-08,CUST010,Isabella Thomas,P007,Desk,Furniture,2,314.99,Credit Card,North,Standard,2024-01-22,629.98
+TRX0123,2024-10-30,CUST022,Patricia Moore,P009,Monitor,Electronics,3,237.49,Debit Card,East,Premium,2024-02-24,712.47
+TRX0124,2025-01-22,CUST043,Michael Brown,P008,Bookshelf,Furniture,2,149.99,PayPal,East,Standard,2023-01-06,299.98
+TRX0125,2025-01-08,CUST049,David Martinez,P009,Monitor,Electronics,4,249.99,Debit Card,South,Premium,2024-01-04,999.96
+TRX0126,2024-08-01,CUST037,Jack Allen,P007,Desk,Furniture,2,299.99,Cash,East,Premium,2022-03-17,599.98
+TRX0127,2024-11-29,CUST046,Sophia Taylor,P007,Desk,Furniture,4,299.99,PayPal,North,Basic,2022-06-26,1199.96
+TRX0128,2024-12-14,CUST038,Lily King,P006,Office Chair,Furniture,1,199.99,Cash,Central,Standard,2022-11-21,199.99
+TRX0129,2024-04-08,CUST047,Robert Miller,P003,Headphones,Electronics,4,149.99,Cash,West,Standard,2021-03-30,599.96
+TRX0130,2024-09-21,CUST040,Zoe Hill,P007,Desk,Furniture,1,299.99,PayPal,East,Premium,2021-07-09,299.99
+TRX0131,2024-12-06,CUST056,Amelia Martin,P009,Monitor,Electronics,1,262.49,Cash,South,Premium,2024-06-20,262.49
+TRX0132,2025-03-17,CUST059,Thomas Lewis,P005,Blender,Appliances,2,56.99,PayPal,North,Premium,2022-01-29,113.98
+TRX0133,2025-03-27,CUST056,Amelia Martin,P002,Smartphone,Electronics,4,699.99,Debit Card,North,Basic,2024-06-20,2799.96
+TRX0134,2024-09-14,CUST051,Daniel Garcia,P001,Laptop,Electronics,3,899.99,Debit Card,West,Basic,2023-02-15,2699.97
+TRX0135,2024-08-04,CUST034,Grace Perez,P007,Desk,Furniture,5,299.99,Credit Card,South,Basic,2022-11-28,1499.95
+TRX0136,2025-02-07,CUST056,Amelia Martin,P007,Desk,Furniture,5,299.99,PayPal,Central,Basic,2024-06-20,1499.95
+TRX0137,2024-07-28,CUST030,Linda Martin,P005,Blender,Appliances,4,59.99,Cash,West,Standard,2022-07-24,239.96
+TRX0138,2025-03-13,CUST035,Henry Roberts,P003,Headphones,Electronics,1,149.99,Debit Card,Central,Standard,2022-07-24,149.99
+TRX0139,2025-02-22,CUST028,Betty Campbell,P005,Blender,Appliances,4,59.99,Credit Card,West,Standard,2023-07-09,239.96
+TRX0140,2024-05-25,CUST016,Amelia Martin,P007,Desk,Furniture,5,299.99,Debit Card,East,Basic,2021-07-11,1499.95
+TRX0141,2025-03-04,CUST026,Nancy Collins,P005,Blender,Appliances,1,62.99,Cash,Central,Premium,2023-05-10,62.99
+TRX0142,2024-12-11,CUST054,Charlotte White,P005,Blender,Appliances,2,62.99,Debit Card,South,Premium,2022-08-24,125.98
+TRX0143,2024-07-07,CUST040,Zoe Hill,P005,Blender,Appliances,2,56.99,Cash,East,Standard,2021-07-09,113.98
+TRX0144,2024-04-18,CUST038,Lily King,P006,Office Chair,Furniture,2,189.99,Debit Card,East,Premium,2022-11-21,379.98
+TRX0145,2024-10-30,CUST012,Mia Robinson,P004,Coffee Maker,Appliances,2,83.99,Debit Card,Central,Premium,2024-04-24,167.98
+TRX0146,2024-08-18,CUST054,Charlotte White,P003,Headphones,Electronics,3,149.99,Debit Card,East,Basic,2022-08-24,449.97
+TRX0147,2024-11-26,CUST005,James Johnson,P003,Headphones,Electronics,2,149.99,Debit Card,North,Standard,2022-05-17,299.98
+TRX0148,2024-04-08,CUST017,Richard Lee,P009,Monitor,Electronics,1,249.99,Debit Card,East,Premium,2022-03-24,249.99
+TRX0149,2024-10-13,CUST053,Joseph Jackson,P006,Office Chair,Furniture,1,199.99,PayPal,North,Premium,2024-02-05,199.99
+TRX0150,2025-01-13,CUST021,Kevin Scott,P010,Keyboard,Electronics,2,85.49,PayPal,East,Premium,2021-02-24,170.98
+TRX0151,2024-10-27,CUST008,Ava Anderson,P003,Headphones,Electronics,1,142.49,Debit Card,West,Basic,2021-07-29,142.49
+TRX0152,2024-05-20,CUST016,Amelia Martin,P009,Monitor,Electronics,2,249.99,PayPal,East,Premium,2021-07-11,499.98
+TRX0153,2025-03-23,CUST035,Henry Roberts,P007,Desk,Furniture,5,299.99,PayPal,North,Standard,2022-07-24,1499.95
+TRX0154,2025-02-10,CUST027,George Adams,P005,Blender,Appliances,1,59.99,Credit Card,West,Standard,2022-03-28,59.99
+TRX0155,2024-07-30,CUST055,William Harris,P006,Office Chair,Furniture,1,199.99,Debit Card,North,Standard,2024-07-11,199.99
+TRX0156,2024-08-20,CUST013,Joseph Jackson,P002,Smartphone,Electronics,4,664.99,Credit Card,Central,Basic,2023-05-15,2659.96
+TRX0157,2024-04-26,CUST051,Daniel Garcia,P006,Office Chair,Furniture,2,199.99,Credit Card,North,Premium,2023-02-15,399.98
+TRX0158,2024-07-16,CUST038,Lily King,P004,Coffee Maker,Appliances,2,79.99,Credit Card,Central,Basic,2022-11-21,159.98
+TRX0159,2024-08-20,CUST055,William Harris,P003,Headphones,Electronics,2,157.49,Debit Card,South,Basic,2024-07-11,314.98
+TRX0160,2025-03-05,CUST056,Amelia Martin,P001,Laptop,Electronics,2,854.99,Debit Card,South,Premium,2024-06-20,1709.98
+TRX0161,2024-09-13,CUST002,Emma Wilson,P003,Headphones,Electronics,3,142.49,Credit Card,West,Premium,2021-08-17,427.47
+TRX0162,2024-05-29,CUST048,Ava Anderson,P002,Smartphone,Electronics,4,699.99,Debit Card,Central,Premium,2023-07-30,2799.96
+TRX0163,2024-05-26,CUST029,Steven Turner,P009,Monitor,Electronics,2,262.49,Cash,Central,Standard,2024-04-21,524.98
+TRX0164,2024-11-21,CUST042,Emma Wilson,P001,Laptop,Electronics,1,899.99,PayPal,West,Premium,2021-07-18,899.99
+TRX0165,2024-05-26,CUST032,Dorothy Nelson,P008,Bookshelf,Furniture,1,142.49,Debit Card,Central,Basic,2021-11-23,142.49
+TRX0166,2024-05-04,CUST009,David Martinez,P005,Blender,Appliances,5,62.99,Debit Card,West,Premium,2024-10-17,314.95
+TRX0167,2024-12-28,CUST019,Thomas Lewis,P008,Bookshelf,Furniture,5,157.49,PayPal,North,Premium,2023-11-01,787.45
+TRX0168,2024-05-29,CUST055,William Harris,P009,Monitor,Electronics,2,249.99,PayPal,South,Standard,2024-07-11,499.98
+TRX0169,2024-09-21,CUST053,Joseph Jackson,P008,Bookshelf,Furniture,4,149.99,Cash,East,Standard,2024-02-05,599.96
+TRX0170,2024-09-08,CUST043,Michael Brown,P005,Blender,Appliances,3,59.99,PayPal,North,Basic,2023-01-06,179.97
+TRX0171,2024-05-14,CUST006,Sophia Taylor,P007,Desk,Furniture,1,299.99,Credit Card,Central,Basic,2022-04-03,299.99
+TRX0172,2025-01-26,CUST036,Chloe Young,P009,Monitor,Electronics,3,237.49,PayPal,East,Premium,2021-11-15,712.47
+TRX0173,2024-11-03,CUST056,Amelia Martin,P001,Laptop,Electronics,3,944.99,Debit Card,East,Basic,2024-06-20,2834.97
+TRX0174,2025-01-21,CUST033,Ryan Mitchell,P004,Coffee Maker,Appliances,2,79.99,Credit Card,North,Standard,2023-05-16,159.98
+TRX0175,2025-01-10,CUST024,Sandra Phillips,P002,Smartphone,Electronics,3,734.99,Credit Card,West,Premium,2024-08-23,2204.97
+TRX0176,2025-02-13,CUST040,Zoe Hill,P009,Monitor,Electronics,1,262.49,Debit Card,North,Basic,2021-07-09,262.49
+TRX0177,2024-08-18,CUST045,James Johnson,P005,Blender,Appliances,3,59.99,Cash,South,Basic,2024-05-21,179.97
+TRX0178,2025-01-15,CUST043,Michael Brown,P007,Desk,Furniture,1,299.99,Cash,North,Premium,2023-01-06,299.99
+TRX0179,2024-12-28,CUST014,Charlotte White,P007,Desk,Furniture,4,299.99,Debit Card,South,Standard,2021-03-07,1199.96
+TRX0180,2024-09-07,CUST047,Robert Miller,P006,Office Chair,Furniture,5,209.99,Cash,North,Basic,2021-03-30,1049.95
+TRX0181,2024-06-20,CUST049,David Martinez,P010,Keyboard,Electronics,1,85.49,Debit Card,West,Premium,2024-01-04,85.49
+TRX0182,2024-11-04,CUST032,Dorothy Nelson,P010,Keyboard,Electronics,4,89.99,Debit Card,South,Premium,2021-11-23,359.96
+TRX0183,2024-05-29,CUST023,Mark Carter,P007,Desk,Furniture,1,299.99,PayPal,Central,Premium,2022-02-12,299.99
+TRX0184,2024-09-05,CUST003,Michael Brown,P004,Coffee Maker,Appliances,4,83.99,Cash,North,Basic,2021-02-21,335.96
+TRX0185,2024-09-02,CUST014,Charlotte White,P003,Headphones,Electronics,3,149.99,Debit Card,North,Basic,2021-03-07,449.97
+TRX0186,2024-12-11,CUST048,Ava Anderson,P007,Desk,Furniture,2,299.99,PayPal,Central,Premium,2023-07-30,599.98
+TRX0187,2024-07-27,CUST033,Ryan Mitchell,P009,Monitor,Electronics,3,237.49,PayPal,North,Standard,2023-05-16,712.47
+TRX0188,2024-04-10,CUST030,Linda Martin,P002,Smartphone,Electronics,3,734.99,PayPal,Central,Standard,2022-07-24,2204.97
+TRX0189,2025-03-30,CUST041,John Smith,P007,Desk,Furniture,3,284.99,PayPal,North,Standard,2023-02-18,854.97
+TRX0190,2024-06-27,CUST052,Mia Robinson,P010,Keyboard,Electronics,4,89.99,Cash,West,Basic,2021-06-11,359.96
+TRX0191,2024-08-03,CUST028,Betty Campbell,P010,Keyboard,Electronics,4,94.49,Cash,West,Standard,2023-07-09,377.96
+TRX0192,2024-09-21,CUST015,William Harris,P006,Office Chair,Furniture,2,189.99,Cash,Central,Premium,2021-03-03,379.98
+TRX0193,2024-07-09,CUST058,Harper Clark,P006,Office Chair,Furniture,3,199.99,Credit Card,North,Basic,2024-03-28,599.97
+TRX0194,2024-08-10,CUST013,Joseph Jackson,P003,Headphones,Electronics,5,149.99,Cash,South,Premium,2023-05-15,749.95
+TRX0195,2024-12-09,CUST030,Linda Martin,P010,Keyboard,Electronics,5,89.99,Debit Card,East,Basic,2022-07-24,449.95
+TRX0196,2024-11-12,CUST005,James Johnson,P008,Bookshelf,Furniture,4,149.99,Debit Card,Central,Basic,2022-05-17,599.96
+TRX0197,2024-09-28,CUST033,Ryan Mitchell,P002,Smartphone,Electronics,3,699.99,PayPal,North,Basic,2023-05-16,2099.97
+TRX0198,2024-10-06,CUST054,Charlotte White,P005,Blender,Appliances,1,56.99,PayPal,West,Premium,2022-08-24,56.99
+TRX0199,2025-01-09,CUST051,Daniel Garcia,P001,Laptop,Electronics,4,944.99,Credit Card,East,Premium,2023-02-15,3779.96
+TRX0200,2024-11-30,CUST033,Ryan Mitchell,P003,Headphones,Electronics,1,149.99,Cash,East,Premium,2023-05-16,149.99
+TRX0201,2024-05-14,CUST033,Ryan Mitchell,P003,Headphones,Electronics,1,149.99,PayPal,West,Premium,2023-05-16,149.99
+TRX0202,2024-12-24,CUST040,Zoe Hill,P003,Headphones,Electronics,3,149.99,Debit Card,West,Standard,2021-07-09,449.97
+TRX0203,2024-09-21,CUST044,Olivia Davis,P010,Keyboard,Electronics,1,89.99,Cash,East,Basic,2022-12-06,89.99
+TRX0204,2025-01-11,CUST044,Olivia Davis,P007,Desk,Furniture,3,299.99,Credit Card,East,Basic,2022-12-06,899.97
+TRX0205,2025-01-24,CUST043,Michael Brown,P003,Headphones,Electronics,3,149.99,PayPal,South,Premium,2023-01-06,449.97
+TRX0206,2025-03-29,CUST006,Sophia Taylor,P005,Blender,Appliances,5,59.99,Debit Card,South,Premium,2022-04-03,299.95
+TRX0207,2025-03-26,CUST054,Charlotte White,P009,Monitor,Electronics,1,249.99,Debit Card,North,Standard,2022-08-24,249.99
+TRX0208,2024-09-06,CUST012,Mia Robinson,P004,Coffee Maker,Appliances,3,79.99,Credit Card,South,Basic,2024-04-24,239.97
+TRX0209,2024-06-19,CUST005,James Johnson,P005,Blender,Appliances,1,62.99,Cash,East,Premium,2022-05-17,62.99
+TRX0210,2024-06-07,CUST039,Samuel Wright,P007,Desk,Furniture,2,299.99,Credit Card,Central,Basic,2021-07-29,599.98
+TRX0211,2024-11-11,CUST003,Michael Brown,P007,Desk,Furniture,3,299.99,PayPal,Central,Standard,2021-02-21,899.97
+TRX0212,2024-11-16,CUST015,William Harris,P009,Monitor,Electronics,2,249.99,PayPal,South,Standard,2021-03-03,499.98
+TRX0213,2025-03-14,CUST037,Jack Allen,P008,Bookshelf,Furniture,4,149.99,PayPal,Central,Premium,2022-03-17,599.96
+TRX0214,2024-11-01,CUST011,Daniel Garcia,P004,Coffee Maker,Appliances,5,79.99,Debit Card,North,Premium,2021-06-28,399.95
+TRX0215,2024-12-03,CUST056,Amelia Martin,P006,Office Chair,Furniture,5,189.99,Cash,East,Basic,2024-06-20,949.95
+TRX0216,2024-06-22,CUST018,Harper Clark,P008,Bookshelf,Furniture,5,149.99,PayPal,North,Basic,2022-04-22,749.95
+TRX0217,2024-11-17,CUST057,Richard Lee,P006,Office Chair,Furniture,1,199.99,Cash,West,Premium,2023-01-11,199.99
+TRX0218,2024-10-09,CUST016,Amelia Martin,P007,Desk,Furniture,1,299.99,Credit Card,North,Standard,2021-07-11,299.99
+TRX0219,2024-05-21,CUST054,Charlotte White,P006,Office Chair,Furniture,2,199.99,Cash,East,Standard,2022-08-24,399.98
+TRX0220,2025-03-23,CUST054,Charlotte White,P003,Headphones,Electronics,4,149.99,Cash,North,Basic,2022-08-24,599.96
+TRX0221,2024-08-10,CUST014,Charlotte White,P003,Headphones,Electronics,5,157.49,PayPal,North,Standard,2021-03-07,787.45
+TRX0222,2024-07-31,CUST020,Evelyn Walker,P002,Smartphone,Electronics,1,699.99,PayPal,Central,Standard,2024-05-17,699.99
+TRX0223,2024-05-03,CUST008,Ava Anderson,P008,Bookshelf,Furniture,5,157.49,Cash,Central,Premium,2021-07-29,787.45
+TRX0224,2024-08-02,CUST046,Sophia Taylor,P003,Headphones,Electronics,3,149.99,Cash,Central,Standard,2022-06-26,449.97
+TRX0225,2024-08-02,CUST037,Jack Allen,P007,Desk,Furniture,2,284.99,Debit Card,North,Premium,2022-03-17,569.98
+TRX0226,2025-01-04,CUST033,Ryan Mitchell,P009,Monitor,Electronics,5,237.49,PayPal,West,Basic,2023-05-16,1187.45
+TRX0227,2025-02-20,CUST025,Brian Hall,P006,Office Chair,Furniture,3,189.99,Debit Card,North,Standard,2024-01-22,569.97
+TRX0228,2024-08-02,CUST047,Robert Miller,P002,Smartphone,Electronics,5,699.99,Credit Card,North,Standard,2021-03-30,3499.95
+TRX0229,2025-01-05,CUST022,Patricia Moore,P003,Headphones,Electronics,4,149.99,Credit Card,South,Basic,2024-02-24,599.96
+TRX0230,2024-11-21,CUST003,Michael Brown,P005,Blender,Appliances,2,56.99,Credit Card,North,Standard,2021-02-21,113.98
+TRX0231,2024-09-06,CUST033,Ryan Mitchell,P007,Desk,Furniture,5,299.99,Debit Card,North,Premium,2023-05-16,1499.95
+TRX0232,2024-07-07,CUST019,Thomas Lewis,P006,Office Chair,Furniture,1,199.99,Debit Card,North,Standard,2023-11-01,199.99
+TRX0233,2024-11-10,CUST057,Richard Lee,P007,Desk,Furniture,4,299.99,Debit Card,South,Standard,2023-01-11,1199.96
+TRX0234,2025-03-21,CUST032,Dorothy Nelson,P006,Office Chair,Furniture,5,199.99,Cash,West,Basic,2021-11-23,999.95
+TRX0235,2024-11-07,CUST039,Samuel Wright,P003,Headphones,Electronics,5,149.99,Debit Card,North,Basic,2021-07-29,749.95
+TRX0236,2024-09-15,CUST043,Michael Brown,P005,Blender,Appliances,3,59.99,PayPal,South,Premium,2023-01-06,179.97
+TRX0237,2024-11-14,CUST023,Mark Carter,P008,Bookshelf,Furniture,1,149.99,PayPal,East,Premium,2022-02-12,149.99
+TRX0238,2024-04-30,CUST005,James Johnson,P007,Desk,Furniture,3,314.99,Credit Card,North,Basic,2022-05-17,944.97
+TRX0239,2025-02-06,CUST044,Olivia Davis,P008,Bookshelf,Furniture,1,149.99,Cash,South,Premium,2022-12-06,149.99
+TRX0240,2024-10-05,CUST024,Sandra Phillips,P007,Desk,Furniture,5,284.99,Credit Card,West,Standard,2024-08-23,1424.95
+TRX0241,2024-10-08,CUST029,Steven Turner,P002,Smartphone,Electronics,5,699.99,Debit Card,West,Standard,2024-04-21,3499.95
+TRX0242,2025-02-27,CUST018,Harper Clark,P004,Coffee Maker,Appliances,1,75.99,Credit Card,West,Premium,2022-04-22,75.99
+TRX0243,2024-10-16,CUST059,Thomas Lewis,P009,Monitor,Electronics,1,249.99,Debit Card,West,Basic,2022-01-29,249.99
+TRX0244,2025-02-08,CUST019,Thomas Lewis,P008,Bookshelf,Furniture,2,142.49,Credit Card,North,Standard,2023-11-01,284.98
+TRX0245,2024-06-28,CUST058,Harper Clark,P008,Bookshelf,Furniture,1,149.99,Debit Card,North,Premium,2024-03-28,149.99
+TRX0246,2025-01-03,CUST019,Thomas Lewis,P005,Blender,Appliances,2,59.99,Debit Card,Central,Basic,2023-11-01,119.98
+TRX0247,2024-06-02,CUST013,Joseph Jackson,P003,Headphones,Electronics,2,149.99,Cash,East,Premium,2023-05-15,299.98
+TRX0248,2025-01-19,CUST024,Sandra Phillips,P008,Bookshelf,Furniture,5,149.99,Cash,North,Standard,2024-08-23,749.95
+TRX0249,2024-10-21,CUST046,Sophia Taylor,P008,Bookshelf,Furniture,5,149.99,PayPal,Central,Basic,2022-06-26,749.95
+TRX0250,2024-06-04,CUST021,Kevin Scott,P002,Smartphone,Electronics,4,699.99,Debit Card,South,Premium,2021-02-24,2799.96
